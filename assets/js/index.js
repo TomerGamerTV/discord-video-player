@@ -326,6 +326,8 @@ if (logo) {
   logo.style.userSelect = 'none';
   logo.setAttribute('draggable', 'false');
   logo.addEventListener('dragstart', (e) => e.preventDefault());
+  // a double-click's second mousedown would select the image and nearby text
+  logo.addEventListener('mousedown', (e) => { if (e.detail > 1) e.preventDefault(); });
 
   logo.addEventListener('dblclick', () => {
     rotation += 360;
