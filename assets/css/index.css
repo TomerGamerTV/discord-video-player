@@ -64,7 +64,7 @@
 }
 
 #infoModal {
-  animation: fadeIn 0.3s forwards;
+  animation: fadeIn 0.3s;
 }
 
 @keyframes fadeIn {
