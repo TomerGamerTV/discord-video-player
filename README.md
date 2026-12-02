@@ -3,7 +3,7 @@
 
   &#xa0;
 
-  <!-- <a href="https://disctok.netlify.app">Demo</a> -->
+  <a href="https://tomergamertv.com/tubecord">Try it live</a>
 </div>
 
 <h1 align="center">TubeCord</h1>
@@ -49,11 +49,13 @@
 
 A website that will fetch random Discord CDN links from our database, and play it inside a website.
 
+**Live at [tomergamertv.com/tubecord](https://tomergamertv.com/tubecord)**
+
 ## 🙏🏻 Donating ##
 
 This whole project was built by only 2 people on their free time, if you want to support us you can do it by donating on our ko-fi profiles:
 
-- [TomerGamerTV](https://feds.lol/TomerGamerTV)
+- [TomerGamerTV](https://tomergamertv.com) ([links](https://feds.lol/TomerGamerTV))
 - [spinfal](https://buymeacoffee.com/spinn)
 
 If you would like to support the development like website hosting and domain name you can do that by donating to TomerGamerTV and mentioning that this is a donation for this project.

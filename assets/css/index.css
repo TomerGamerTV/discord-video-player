@@ -5,25 +5,48 @@
   /* Adjust the path as necessary */
   font-weight: normal;
   font-style: normal;
+  font-display: swap;
 }
 
 * {
   font-family: 'FredokaOne', sans-serif;
 }
 
+html {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+#three-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.safe-x {
+  padding-left: max(0.75rem, env(safe-area-inset-left));
+  padding-right: max(0.75rem, env(safe-area-inset-right));
+}
+
 .video-wrapper {
   position: relative;
   width: 100%;
-  max-width: 795px;
-  padding-bottom: 56.25%;
-  /* this is for 16:9 aspect ratio */
+  aspect-ratio: 16 / 9;
+  /* keep the buttons on screen on short viewports */
+  max-height: 60svh;
   background: rgb(0, 0, 0);
-  /* pptional: to ensure any excess space is black */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.35), 0 0 0 1px rgb(255 255 255 / 0.06);
 }
 
 @media (max-width: 767px) {
   .video-wrapper {
-    padding-bottom: 90%;
+    aspect-ratio: 1 / 1;
+    max-height: 55svh;
   }
 }
 
@@ -37,7 +60,8 @@
 }
 
 .error-card {
-  padding: 1.5em;
+  padding: 1em 1.25em;
+  overflow-wrap: anywhere;
   background-color: #e7828430;
   border: 1px solid #e78284;
   border-radius: 5px;
@@ -79,4 +103,15 @@
 
 .text-shadow {
   text-shadow: 1px 1px 10px rgb(0, 0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  #three-canvas {
+    display: none;
+  }
 }

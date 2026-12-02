@@ -66,6 +66,9 @@ if (modal) {
     }
   });
 }
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') hideModal();
+});
 
 const enableButton = (buttonId, prevVideoListener) => {
   const button = document.getElementById(buttonId);
