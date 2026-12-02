@@ -6,7 +6,9 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "lintejs": "ejslint ./views/index.ejs",
-    "start": "pnpm run lintejs && node app.js"
+    "start": "pnpm run lintejs && node app.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
   },
   "keywords": [],
   "author": "",

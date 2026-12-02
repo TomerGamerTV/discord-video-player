@@ -8,13 +8,13 @@
   <title>
     <%= name %>
   </title>
-  <link rel="icon" type="image/png" href="/assets/images/logo.png">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" />
-  <link rel="stylesheet" href="/assets/css/index.css" />
-  <script src="/assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/index.css" />
+  <script src="assets/js/tailwind-config.js"></script>
   <style>
     #three-canvas {
       position: fixed;
@@ -74,7 +74,7 @@
         </div>
         <div class="video-wrapper">
           <video id="player" class="video-player" controls preload="auto" playsinline
-            src="/stream?url=<%= encodeURIComponent(link) %>" type="<%= videoFormat %>">
+            src="stream?url=<%= encodeURIComponent(link) %>" type="<%= videoFormat %>">
             <p>To view this video please enable JavaScript, and consider upgrading to a web browser that <a
                 href="https://videojs.com/html5-video-support/" target="_blank">supports HTML5 video</a></p>
           </video>
@@ -331,7 +331,7 @@
     });
   </script>
 
-  <script src="/assets/js/index.js?v=<%= Math.floor(Math.random() * 999) %>"></script>
+  <script src="assets/js/index.js?v=<%= Math.floor(Math.random() * 999) %>"></script>
   <script defer>
     console.log(
       '%cDebug Info%c\n\n' +
@@ -350,7 +350,7 @@
 
     sessionStorage.removeItem("videoHistory");
     videoHistory = [];
-    checkVideo("/stream?url=<%= encodeURIComponent(link) %>");
+    checkVideo("stream?url=<%= encodeURIComponent(link) %>");
   </script>
 </body>
 

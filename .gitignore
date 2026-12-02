@@ -2,3 +2,6 @@ node_modules/
 .vscode/settings.json
 views/index.txt
 .env
+worker/template.js
+.wrangler/
+.dev.vars

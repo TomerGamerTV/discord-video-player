@@ -99,10 +99,10 @@ document.getElementById("nextVideo").addEventListener("click", () => {
     player.src = videoHistory[currentIndex];
     checkVideo(player.src);
   } else {
-    fetch("/api/link")
+    fetch("api/link")
       .then(res => res.text())
       .then(line => {
-        const proxied = '/stream?url=' + encodeURIComponent(line);
+        const proxied = 'stream?url=' + encodeURIComponent(line);
         videoHistory.push(proxied);
         currentIndex++;
 
@@ -231,7 +231,7 @@ function checkVideo(videoUrl) {
     errorCard.classList.add('hidden');
   }, { once: true });
 
-  fetch(`/api/check-video?url=${encodeURIComponent(videoUrl)}`)
+  fetch(`api/check-video?url=${encodeURIComponent(videoUrl)}`)
     .then(response => response.json())
     .then(data => {
       if (data.error) {
