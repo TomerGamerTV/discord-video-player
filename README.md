@@ -9,19 +9,19 @@
 <h1 align="center">TubeCord</h1>
 <p align="center"><small>Russian Roulette But With Discord Videos 😂</small></p>
 <p align="center">
-  <img alt="Github top language" src="https://img.shields.io/github/languages/top/TubeCord/discord-video-player?color=56BEB8">
+  <img alt="Github top language" src="https://img.shields.io/github/languages/top/TomerGamerTV/discord-video-player?color=56BEB8">
 
-  <img alt="Github language count" src="https://img.shields.io/github/languages/count/TubeCord/discord-video-player?color=56BEB8">
+  <img alt="Github language count" src="https://img.shields.io/github/languages/count/TomerGamerTV/discord-video-player?color=56BEB8">
 
-  <img alt="Repository size" src="https://img.shields.io/github/repo-size/TubeCord/discord-video-player?color=56BEB8">
+  <img alt="Repository size" src="https://img.shields.io/github/repo-size/TomerGamerTV/discord-video-player?color=56BEB8">
 
-  <img alt="License" src="https://img.shields.io/github/license/TubeCord/discord-video-player?color=56BEB8">
+  <img alt="License" src="https://img.shields.io/github/license/TomerGamerTV/discord-video-player?color=56BEB8">
 
-  <!-- <img alt="Github issues" src="https://img.shields.io/github/issues/TubeCord/discord-video-player?color=56BEB8" /> -->
+  <!-- <img alt="Github issues" src="https://img.shields.io/github/issues/TomerGamerTV/discord-video-player?color=56BEB8" /> -->
 
-  <!-- <img alt="Github forks" src="https://img.shields.io/github/forks/TubeCord/discord-video-player?color=56BEB8" /> -->
+  <!-- <img alt="Github forks" src="https://img.shields.io/github/forks/TomerGamerTV/discord-video-player?color=56BEB8" /> -->
 
-  <!-- <img alt="Github stars" src="https://img.shields.io/github/stars/TubeCord/discord-video-player?color=56BEB8" /> -->
+  <!-- <img alt="Github stars" src="https://img.shields.io/github/stars/TomerGamerTV/discord-video-player?color=56BEB8" /> -->
 </p>
 
 <!-- Status -->
@@ -77,7 +77,7 @@ Before starting :checkered_flag:, you need to have [Git](https://git-scm.com), [
 
 ```bash
 # Clone this project
-$ git clone https://github.com/TubeCord/discord-video-player.git tubecord
+$ git clone https://github.com/TomerGamerTV/discord-video-player.git tubecord
 
 # Access
 $ cd tubecord
@@ -95,11 +95,11 @@ $ pnpm start
 
 Thank you for your interest in contributing to this project! We welcome any contributions that can enhance the functionality and usability of our website and bot.
 
-For detailed instructions on how to grab and share video links, please refer to our [Contribution Guide](https://github.com/TubeCord/discord-video-player/wiki/Contribution-Guide) inside the Wiki. It provides step-by-step instructions and tips on how to effectively install, run, find and share video links.
+For detailed instructions on how to grab and share video links, please refer to our [Contribution Guide](https://github.com/TomerGamerTV/discord-video-player/wiki/Contribution-Guide) inside the Wiki. It provides step-by-step instructions and tips on how to effectively install, run, find and share video links.
 
 We appreciate your efforts in contributing to our project and helping us build a comprehensive video database. Your contributions will make a difference in providing a better user experience for all our users.
 
-If you have any questions or need further assistance, please don't hesitate to reach out to us through [GitHub Issues](https://github.com/TubeCord/discord-video-player/issues).
+If you have any questions or need further assistance, please don't hesitate to reach out to us through [GitHub Issues](https://github.com/TomerGamerTV/discord-video-player/issues).
 
 We look forward to your contributions 🙏🏻
 
@@ -141,7 +141,7 @@ Additionally, we cannot guarantee the availability or functionality of the links
 
 **Limitation of Liability**: By using our website and accessing the links shared by other users, you acknowledge and agree that you assume all risks and responsibilities associated with the content and usage of those links.
 
-If you come across any links that contain illegal material or grossly violate Discord's ToS, please report them to us through [GitHub](https://github.com/TubeCord/discord-video-player/issues) Issues or directly to Discord. We will take appropriate action to address the issue.
+If you come across any links that contain illegal material or grossly violate Discord's ToS, please report them to us through [GitHub](https://github.com/TomerGamerTV/discord-video-player/issues) Issues or directly to Discord. We will take appropriate action to address the issue.
 
 &#xa0;
 
