@@ -3,7 +3,7 @@ import render from './template.js';
 import config from '../config.json';
 
 const BASE = '/tubecord';
-const DB_URL = 'https://raw.githubusercontent.com/TubeCord/database/main/discord_cdn_links.txt';
+const DB_URL = 'https://raw.githubusercontent.com/TomerGamerTV/database/main/discord_cdn_links.txt';
 const VIDEO_TYPES = { mp4: 'video/mp4', webm: 'video/webm', ogg: 'video/ogg', mov: 'video/quicktime' };
 const PASS_HEADERS = ['content-type', 'content-length', 'content-range', 'accept-ranges', 'cache-control'];
 

@@ -132,7 +132,7 @@ function getVideo(videoFormat) {
 }
 
 async function getRandomLineFromGithub() {
-  const url = 'https://raw.githubusercontent.com/TubeCord/database/main/discord_cdn_links.txt';
+  const url = 'https://raw.githubusercontent.com/TomerGamerTV/database/main/discord_cdn_links.txt';
 
   try {
     const response = await fetch(url);

@@ -192,7 +192,7 @@ document.getElementById("viewHistory").addEventListener("click", () => {
   }).join("<br>")}` : "Your history is unavailable, try watching some videos first!"}`, `
     <div class="flex gap-2">
       <button id="clearHistory" class="bg-secondary-button hover:bg-secondary-button-hover text-white py-2 px-4 rounded" onclick="sessionStorage.removeItem('videoHistory'); videoHistory = []; currentIndex = 0; showModal('Success', 'Your watch history has been cleared!', null);">Clear History</button>
-      <button id="reportLink" class="bg-danger-button hover:bg-danger-button-hover text-white py-2 px-4 rounded" onclick="window.open('https://github.com/TubeCord/database/issues/new?labels=report&title=[REPORT]%20Bad%20Link&body=Link:%20${player.src}%0AWhy%20this%20link%20is%20bad:%20');">Report Link</button>
+      <button id="reportLink" class="bg-danger-button hover:bg-danger-button-hover text-white py-2 px-4 rounded" onclick="window.open('https://github.com/TomerGamerTV/database/issues/new?labels=report&title=[REPORT]%20Bad%20Link&body=Link:%20${player.src}%0AWhy%20this%20link%20is%20bad:%20');">Report Link</button>
     </div>
   `);
 });
